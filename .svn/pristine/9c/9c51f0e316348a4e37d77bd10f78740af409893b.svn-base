@@ -1,0 +1,37 @@
+
+
+
+#server configuration
+server.port=8088
+
+#data source configuration
+#spring.datasource.username=C##FANTAIL_QUALITY
+spring.datasource.username=FANTAIL_QUALITY_R
+spring.datasource.password=password
+spring.datasource.url=jdbc:oracle:thin:@192.168.0.252:1521:orcl
+spring.datasource.driver-class-name=oracle.jdbc.driver.OracleDriver
+
+#log
+logging.pattern.console= %d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n
+
+#Profile Properties
+spring.profiles.active=DEV
+spring.main.allow-bean-definition-overriding=true
+
+# Email Configuration
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=vishalchandel62@gmail.com
+spring.mail.password=qimhqnghzzyxgksf
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+
+captcha.image.directory=/home/credentek/captchaImages/
+
+#hibernate configuration
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.Oracle12cDialect
+spring.jpa.properties.hibernate.show_sql=false
+#persist session
+spring.session.store-type=jdbc
+spring.session.jdbc.intialize-schema=always
+spring.session.timeout=900

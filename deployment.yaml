@@ -1,0 +1,17 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: manageremailalertscheduler510-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: manageremailalertscheduler510
+  template:
+    metadata:
+      labels:
+        app: manageremailalertscheduler510
+    spec:
+      containers:
+      - name: manageremailalertscheduler510-container
+        image: deepak4414/manageremailalertscheduler510:latest
